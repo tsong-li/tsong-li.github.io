@@ -1,7 +1,7 @@
 (() => {
   // A visitor gate for GitHub Pages, not server-side access control. The public
   // repository and asset URLs remain public. Keep the default HTML inert.
-  const PASSWORD_DIGEST = "efd758702eea8915a72bf6b584f155ea2d24e0be030e8fd04ddcac2ab5309fdd";
+  const PASSWORD_DIGEST = "68715985d99fb83d34828129684edcb5f6ce26620b4371386a39dd128be78db8";
   const SESSION_KEY = "portfolio-work-access-v1";
   const PUBLIC_HOME_IDS = new Set([
     "", "main", "hero-title", "approach", "approach-heading", "about",
